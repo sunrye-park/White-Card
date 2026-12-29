@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  /* Elegant White/Gray Theme */
-  --background: 210 40% 98%;      /* Soft off-white */
+  /* 종이 명함과 같은 크림 바탕 (#F1EDDD) */
+  --background: 48 42% 91%;
   --foreground: 222 47% 11%;      /* Deep dark blue-gray */
   
   --primary: 222 47% 11%;         /* Matches foreground for high contrast elements */
@@ -56,10 +56,11 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    word-break: keep-all;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Outfit', sans-serif;
+    font-family: inherit;
   }
 }
 
