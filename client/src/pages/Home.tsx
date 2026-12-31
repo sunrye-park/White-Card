@@ -7,9 +7,9 @@ import { useTrackVisitor } from "@/hooks/use-visitors";
 // 캐릭터 그림(상반신). 받은 원본 전신은 attached_assets/character_*_standing.webp, _sitting.webp
 import characterEdu from "@assets/character_edu_half.webp";
 import characterVideo from "@assets/character_video_half.webp";
-// 법인 홈페이지(ai.re-frame.kr)와 교육원(edu.re-frame.kr)의 파비콘 — 두 사이트가 같은 파일을 씁니다
+// 법인 홈페이지(re-frame.kr)와 교육원(edu.re-frame.kr)의 파비콘 — 두 사이트가 같은 파일을 씁니다
 import reframeFavicon from "@assets/reframe-favicon.png";
-// 리프레임뉴스(re-frame.kr)의 파비콘
+// 리프레임뉴스(news.re-frame.kr)의 파비콘
 import newsFavicon from "@assets/reframe-news-favicon.svg";
 // 인스타그램(@reframe_ai_) 프로필 로고 — 흰 바탕을 투명하게 만든 것
 import instaLogo from "@assets/reframe-insta-logo.png";
@@ -138,7 +138,7 @@ export default function Home() {
 
           <div className="mt-2 grid grid-cols-3 gap-2">
             <ContactButton
-              href="https://ai.re-frame.kr/?utm_source=ecard&utm_medium=referral"
+              href="https://re-frame.kr/?utm_source=ecard&utm_medium=referral"
               icon={
                 <img
                   src={reframeFavicon}
@@ -167,7 +167,7 @@ export default function Home() {
               delay={0.3}
             />
             <ContactButton
-              href="https://re-frame.kr/"
+              href="https://news.re-frame.kr/"
               icon={
                 <img
                   src={newsFavicon}
