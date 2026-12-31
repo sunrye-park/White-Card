@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Award, Mail } from "lucide-react";
-import { SiNaver } from "react-icons/si";
 import { ContactButton } from "@/components/ContactButton";
 import { useTrackVisitor } from "@/hooks/use-visitors";
 // 캐릭터 그림(상반신). 받은 원본 전신은 attached_assets/character_*_standing.webp, _sitting.webp
@@ -13,6 +12,8 @@ import reframeFavicon from "@assets/reframe-favicon.png";
 import newsFavicon from "@assets/reframe-news-favicon.svg";
 // 인스타그램(@reframe_ai_) 프로필 로고 — 흰 바탕을 투명하게 만든 것
 import instaLogo from "@assets/reframe-insta-logo.png";
+// 유튜브 채널 「모두의쌤」 로고 — 받은 그림에서 원만 잘라 바깥을 투명하게 만든 것 (원본은 youtube-modussaem-logo_original.png)
+import youtubeLogo from "@assets/youtube-modussaem-logo.png";
 // 프레임뷰미디어 로고 전체 (화면용으로 줄인 것. 받은 원본은 frameview-logo_original.png)
 import frameviewLogo from "@assets/frameview-logo.png";
 
@@ -25,6 +26,8 @@ import frameviewLogo from "@assets/frameview-logo.png";
 
 const CONTACT_EMAIL = "so@re-frame.kr";
 const CONTACT_HREF = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("[전자명함] 문의드립니다")}`;
+
+// 블로그는 전자명함에 넣지 않습니다 (2026-12-31 결정). 법인 홈페이지(re-frame.kr)에 블로그 세 곳이 모두 걸려 있습니다.
 
 const STEPS = [
   { label: "요구분석", color: "#F68944" },
@@ -188,12 +191,13 @@ export default function Home() {
               subLabel="@reframe_ai_"
               delay={0.38}
             />
+            {/* 유튜브 채널 「모두의쌤」 — 받은 공유 주소에서 추적용 꼬리(?si=…)는 뺐습니다 */}
             <ContactButton
-              href="https://blog.naver.com/frameview-"
-              icon={<SiNaver className="h-3 w-3 text-white" />}
-              iconColor="#03C75A"
-              label="블로그"
-              subLabel="친절한 AI활용"
+              href="https://www.youtube.com/channel/UCWtUgweCiNgX5kiNLGovRwQ"
+              icon={<img src={youtubeLogo} alt="" className="h-7 w-7 object-contain" />}
+              iconColor="transparent"
+              label="유튜브"
+              subLabel="모두의쌤"
               delay={0.42}
             />
             <ContactButton
